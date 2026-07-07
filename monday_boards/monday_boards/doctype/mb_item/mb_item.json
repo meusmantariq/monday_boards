@@ -1,0 +1,202 @@
+{
+  "doctype": "DocType",
+  "name": "MB Item",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "track_changes": 1,
+  "autoname": "field:title",
+  "title_field": "item_name",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "item_name",
+      "label": "Item Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "board",
+      "label": "Board",
+      "fieldtype": "Link",
+      "options": "MB Board",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "board_group",
+      "label": "Group",
+      "fieldtype": "Link",
+      "options": "MB Board Group",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Not Started\nWorking on it\nStuck\nDone\nCancelled",
+      "default": "Not Started",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "priority",
+      "label": "Priority",
+      "fieldtype": "Select",
+      "options": "Low\nMedium\nHigh\nUrgent",
+      "default": "Medium",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "owner_user",
+      "label": "Owner",
+      "fieldtype": "Link",
+      "options": "User",
+      "default": "__user"
+    },
+    {
+      "fieldname": "assignee",
+      "label": "Assignee",
+      "fieldtype": "Link",
+      "options": "User",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "start_date",
+      "label": "Start Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "due_date",
+      "label": "Due Date",
+      "fieldtype": "Date",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "progress",
+      "label": "Progress %",
+      "fieldtype": "Percent",
+      "default": 0
+    },
+    {
+      "fieldname": "budget",
+      "label": "Budget",
+      "fieldtype": "Currency"
+    },
+    {
+      "fieldname": "tags",
+      "label": "Tags",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "description",
+      "label": "Description",
+      "fieldtype": "Text Editor"
+    },
+    {
+      "fieldname": "parent_item",
+      "label": "Parent Item",
+      "fieldtype": "Link",
+      "options": "MB Item"
+    },
+    {
+      "fieldname": "dependency",
+      "label": "Dependency",
+      "fieldtype": "Link",
+      "options": "MB Item"
+    },
+    {
+      "fieldname": "archived",
+      "label": "Archived",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "fieldname": "erp_section",
+      "label": "ERPNext Links",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "erp_project",
+      "label": "ERP Project",
+      "fieldtype": "Link",
+      "options": "Project"
+    },
+    {
+      "fieldname": "erp_task",
+      "label": "ERP Task",
+      "fieldtype": "Link",
+      "options": "Task"
+    },
+    {
+      "fieldname": "customer",
+      "label": "Customer",
+      "fieldtype": "Link",
+      "options": "Customer"
+    },
+    {
+      "fieldname": "employee",
+      "label": "Employee",
+      "fieldtype": "Link",
+      "options": "Employee"
+    },
+    {
+      "fieldname": "quotation",
+      "label": "Quotation",
+      "fieldtype": "Link",
+      "options": "Quotation"
+    },
+    {
+      "fieldname": "sales_order",
+      "label": "Sales Order",
+      "fieldtype": "Link",
+      "options": "Sales Order"
+    },
+    {
+      "fieldname": "material_request",
+      "label": "Material Request",
+      "fieldtype": "Link",
+      "options": "Material Request"
+    },
+    {
+      "fieldname": "values_section",
+      "label": "Custom Values",
+      "fieldtype": "Section Break"
+    },
+    {
+      "fieldname": "checklists",
+      "label": "Checklists",
+      "fieldtype": "Table",
+      "options": "MB Checklist"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Monday Boards Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Monday Boards User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

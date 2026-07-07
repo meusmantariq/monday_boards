@@ -1,0 +1,88 @@
+{
+  "doctype": "DocType",
+  "name": "MB View",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "track_changes": 1,
+  "autoname": "field:title",
+  "title_field": "view_name",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "view_name",
+      "label": "View Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "board",
+      "label": "Board",
+      "fieldtype": "Link",
+      "options": "MB Board",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "view_type",
+      "label": "View Type",
+      "fieldtype": "Select",
+      "options": "Table\nKanban\nCalendar\nTimeline\nGantt\nDashboard\nWorkload\nGallery\nMap",
+      "default": "Table",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "is_default",
+      "label": "Default",
+      "fieldtype": "Check",
+      "default": 0
+    },
+    {
+      "fieldname": "filter_json",
+      "label": "Filter JSON",
+      "fieldtype": "Code",
+      "options": "JSON"
+    },
+    {
+      "fieldname": "sort_json",
+      "label": "Sort JSON",
+      "fieldtype": "Code",
+      "options": "JSON"
+    },
+    {
+      "fieldname": "layout_json",
+      "label": "Layout JSON",
+      "fieldtype": "Code",
+      "options": "JSON"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Monday Boards Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Monday Boards User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}

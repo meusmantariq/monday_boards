@@ -1,0 +1,38 @@
+{
+  "doctype": "Workspace",
+  "name": "Monday Boards",
+  "label": "Monday Boards",
+  "title": "Monday Boards",
+  "module": "Monday Boards",
+  "public": 1,
+  "is_standard": 1,
+  "icon": "project",
+  "content": "[{\"type\":\"header\",\"data\":{\"text\":\"Monday Boards WorkOS\"}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Workspaces\"}},{\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Boards\"}}]",
+  "shortcuts": [
+    {
+      "type": "DocType",
+      "link_to": "MB Workspace",
+      "label": "Workspaces"
+    },
+    {
+      "type": "DocType",
+      "link_to": "MB Board",
+      "label": "Boards"
+    },
+    {
+      "type": "DocType",
+      "link_to": "MB Item",
+      "label": "Items"
+    },
+    {
+      "type": "DocType",
+      "link_to": "MB Automation Rule",
+      "label": "Automations"
+    },
+    {
+      "type": "DocType",
+      "link_to": "MB Dashboard",
+      "label": "Dashboards"
+    }
+  ]
+}

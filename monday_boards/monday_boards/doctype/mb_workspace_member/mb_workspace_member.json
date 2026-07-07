@@ -1,0 +1,33 @@
+{
+  "doctype": "DocType",
+  "name": "MB Workspace Member",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "track_changes": 1,
+  "autoname": "hash",
+  "title_field": "user",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "user",
+      "label": "User",
+      "fieldtype": "Link",
+      "options": "User",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "role",
+      "label": "Role",
+      "fieldtype": "Select",
+      "options": "Owner\nAdmin\nMember\nGuest",
+      "default": "Member",
+      "in_list_view": 1
+    }
+  ],
+  "permissions": []
+}

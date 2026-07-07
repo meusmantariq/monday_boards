@@ -1,0 +1,12 @@
+[
+  {
+    "doctype": "Role",
+    "role_name": "Monday Boards Manager",
+    "desk_access": 1
+  },
+  {
+    "doctype": "Role",
+    "role_name": "Monday Boards User",
+    "desk_access": 1
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "doctype": "DocType",
+  "name": "MB Checklist Item",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "track_changes": 1,
+  "autoname": "hash",
+  "title_field": "task",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "task",
+      "label": "Task",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "completed",
+      "label": "Completed",
+      "fieldtype": "Check",
+      "default": 0,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "assigned_to",
+      "label": "Assigned To",
+      "fieldtype": "Link",
+      "options": "User"
+    },
+    {
+      "fieldname": "due_date",
+      "label": "Due Date",
+      "fieldtype": "Date"
+    }
+  ],
+  "permissions": []
+}

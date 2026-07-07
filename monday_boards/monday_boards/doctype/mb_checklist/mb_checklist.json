@@ -1,0 +1,36 @@
+{
+  "doctype": "DocType",
+  "name": "MB Checklist",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "track_changes": 1,
+  "autoname": "hash",
+  "title_field": "checklist_name",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "checklist_name",
+      "label": "Checklist Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "items",
+      "label": "Items",
+      "fieldtype": "Table",
+      "options": "MB Checklist Item"
+    },
+    {
+      "fieldname": "completed",
+      "label": "Completed",
+      "fieldtype": "Check",
+      "default": 0
+    }
+  ],
+  "permissions": []
+}

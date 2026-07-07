@@ -1,0 +1,6 @@
+recursive-include monday_boards *.json *.js *.css *.html *.md *.txt *.py
+include README.md
+include INSTALL.md
+include SCOPE.md
+include requirements.txt
+include license.txt

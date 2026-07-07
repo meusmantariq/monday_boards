@@ -1,0 +1,41 @@
+{
+  "doctype": "DocType",
+  "name": "MB Automation Action",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 1,
+  "editable_grid": 1,
+  "track_changes": 1,
+  "autoname": "hash",
+  "title_field": "action_type",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "action_type",
+      "label": "Action Type",
+      "fieldtype": "Select",
+      "options": "Notify User\nSend Email\nMove Item\nAssign User\nCreate ERPNext Task\nCreate Project\nCreate Calendar Event\nArchive Item\nDuplicate Item\nWebhook",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "target",
+      "label": "Target",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "value",
+      "label": "Value",
+      "fieldtype": "Text"
+    },
+    {
+      "fieldname": "sort_order",
+      "label": "Sort Order",
+      "fieldtype": "Int",
+      "default": 0
+    }
+  ],
+  "permissions": []
+}

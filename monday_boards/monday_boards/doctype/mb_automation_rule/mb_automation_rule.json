@@ -1,0 +1,88 @@
+{
+  "doctype": "DocType",
+  "name": "MB Automation Rule",
+  "module": "Monday Boards",
+  "custom": 0,
+  "is_submittable": 0,
+  "istable": 0,
+  "editable_grid": 0,
+  "track_changes": 1,
+  "autoname": "field:title",
+  "title_field": "rule_name",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "fields": [
+    {
+      "fieldname": "rule_name",
+      "label": "Rule Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "board",
+      "label": "Board",
+      "fieldtype": "Link",
+      "options": "MB Board",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "enabled",
+      "label": "Enabled",
+      "fieldtype": "Check",
+      "default": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "trigger_type",
+      "label": "Trigger Type",
+      "fieldtype": "Select",
+      "options": "Status Change\nDate Arrives\nItem Created\nItem Moved\nColumn Changed\nSchedule\nManual",
+      "default": "Status Change",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "condition_json",
+      "label": "Condition JSON",
+      "fieldtype": "Code",
+      "options": "JSON"
+    },
+    {
+      "fieldname": "actions",
+      "label": "Actions",
+      "fieldtype": "Table",
+      "options": "MB Automation Action"
+    },
+    {
+      "fieldname": "last_run",
+      "label": "Last Run",
+      "fieldtype": "Datetime"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 0,
+      "cancel": 0,
+      "amend": 0
+    },
+    {
+      "role": "Monday Boards Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Monday Boards User",
+      "read": 1,
+      "write": 1,
+      "create": 1
+    }
+  ]
+}
